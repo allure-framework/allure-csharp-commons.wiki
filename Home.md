@@ -14,3 +14,4 @@ Public API of this implementation is quite similar to [Java API](https://github.
 * [Events](Events)
 * [AllureConfig](AllureConfig)
 * [AttributeManager](AttributeManager)
+* [AllureResultsUtils](AllureResultsUtils)
