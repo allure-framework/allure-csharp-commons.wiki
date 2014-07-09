@@ -1,5 +1,5 @@
 * **[Home](Home)**
 * [Allure](Allure)
 * [Events](Events)
-* [AllureResultsUtils](AllureResultsUtils)
+* [Config](Config)
 * [AttributeManager](AttributeManager)
